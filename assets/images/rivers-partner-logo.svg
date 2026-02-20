@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="title desc">
+  <title id="title">Rivers Partner Logo Placeholder</title>
+  <desc id="desc">Green and blue shield style placeholder logo.</desc>
+  <path d="M120 18l90 34v60c0 56-34 96-90 110C64 208 30 168 30 112V52l90-34z" fill="#f7fbff" stroke="#0f62fe" stroke-width="10" />
+  <path d="M120 46l58 22v40c0 37-21 65-58 79-37-14-58-42-58-79V68l58-22z" fill="#16a34a" opacity="0.2" />
+  <path d="M76 132c16-28 27-37 44-37 17 0 28 9 44 37" fill="none" stroke="#16a34a" stroke-width="10" stroke-linecap="round" />
+  <path d="M86 90h68" stroke="#0f62fe" stroke-width="10" stroke-linecap="round" />
+  <circle cx="120" cy="72" r="12" fill="#0f62fe" />
+</svg>

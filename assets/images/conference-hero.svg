@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">Conference Hero Placeholder</title>
+  <desc id="desc">Abstract conference background image in blue and green brand colors.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f62fe" />
+      <stop offset="1" stop-color="#0a2a5a" />
+    </linearGradient>
+    <radialGradient id="glow" cx="0.2" cy="0.2" r="0.8">
+      <stop offset="0" stop-color="#22c55e" stop-opacity="0.5" />
+      <stop offset="1" stop-color="#22c55e" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="520" fill="url(#bg)" />
+  <rect width="1200" height="520" fill="url(#glow)" />
+  <circle cx="230" cy="360" r="170" fill="#ffffff" opacity="0.08" />
+  <circle cx="1020" cy="140" r="170" fill="#22c55e" opacity="0.15" />
+  <path d="M0 420c140-60 300-110 480-110s340 50 720 140v70H0z" fill="#16a34a" opacity="0.22" />
+  <text x="84" y="148" fill="#ffffff" font-family="Arial, sans-serif" font-size="56" font-weight="700">Rivers Youth Conference 2026</text>
+  <text x="84" y="206" fill="#d8e8ff" font-family="Arial, sans-serif" font-size="32">Leadership • Innovation • Economic Growth</text>
+</svg>
